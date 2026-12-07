@@ -1,0 +1,19 @@
+{
+  "source": "synthetic",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "size": 800,
+  "epochs": 8,
+  "quick": false,
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "threads": 1,
+  "runs": 123,
+  "train_end": 2015,
+  "valid_end": 2017
+}

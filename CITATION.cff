@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article when using this method."
+title: "TriAudit Toolkit"
+type: software
+version: 0.1.0
+authors:
+  - name: "TriAudit Toolkit project"
+contact:
+  - family-names: Ping
+    given-names: Wenjie
+    email: wp302@georgetown.edu
+license: MIT
+preferred-citation:
+  type: article
+  title: "Multimodal Fraud Detection in Financial Statements: A Trimodal Attention Network With Contrastive Evidence Chain Construction"
+  authors:
+    - family-names: Ping
+      given-names: Wenjie
+    - family-names: Jiao
+      given-names: Yanan
+    - family-names: Fan
+      given-names: Huijie
+    - family-names: Zhang
+      given-names: Xuguang
+  journal: "IEEE Access"
+  year: 2026
+  volume: 14
+  start: 80456
+  end: 80468
+  doi: 10.1109/ACCESS.2026.3695466

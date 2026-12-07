@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "triaudit-toolkit"
+version = "0.1.0"
+description = "Trimodal risk screening and traceable document evidence chains"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24,<3", "torch>=2.6,<3", "scikit-learn>=1.3,<2"]
+[project.optional-dependencies]
+dev = ["pytest>=7,<10"]
+pdf = ["pdfplumber>=0.11,<1"]
+[project.scripts]
+triaudit = "triaudit.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
